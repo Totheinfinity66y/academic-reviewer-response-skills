@@ -1,0 +1,4 @@
+interface:
+  display_name: "致谢与客观回应"
+  short_description: "起草专业克制的审稿致谢开场"
+  default_prompt: "Use $review-acknowledgement-drafter to draft a concise academic acknowledgement for these reviewer comments."

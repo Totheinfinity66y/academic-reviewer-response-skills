@@ -1,0 +1,4 @@
+interface:
+  display_name: "局限性承认"
+  short_description: "客观承认研究边界和未来方向"
+  default_prompt: "Use $limitation-acknowledger to acknowledge this limitation without weakening the core contribution."

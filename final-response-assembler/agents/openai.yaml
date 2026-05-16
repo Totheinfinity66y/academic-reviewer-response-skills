@@ -1,0 +1,4 @@
+interface:
+  display_name: "最终回复组装"
+  short_description: "汇编并审计完整审稿回复信"
+  default_prompt: "Use $final-response-assembler to compile a complete Response to Reviewers letter from these finalized modules."

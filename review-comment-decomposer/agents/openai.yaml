@@ -1,0 +1,4 @@
+interface:
+  display_name: "审稿意见解构"
+  short_description: "拆解复杂审稿意见为可执行条目"
+  default_prompt: "Use $review-comment-decomposer to decompose this reviewer paragraph into categorized actionable comments."

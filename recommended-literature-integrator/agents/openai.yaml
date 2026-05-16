@@ -1,0 +1,4 @@
+interface:
+  display_name: "推荐文献整合"
+  short_description: "格式化推荐文献的整合说明"
+  default_prompt: "Use $recommended-literature-integrator to explain where and how these recommended references were integrated."

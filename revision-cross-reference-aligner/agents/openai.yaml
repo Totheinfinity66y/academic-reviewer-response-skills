@@ -1,0 +1,4 @@
+interface:
+  display_name: "修改内容交叉引用"
+  short_description: "将回复映射到页码行号和章节"
+  default_prompt: "Use $revision-cross-reference-aligner to add manuscript page, line, and section cross-references to these responses."

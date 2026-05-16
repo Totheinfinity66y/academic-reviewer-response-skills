@@ -1,0 +1,4 @@
+interface:
+  display_name: "逐点回应结构对齐"
+  short_description: "将意见与回复排成清晰逐点格式"
+  default_prompt: "Use $point-by-point-response-aligner to format these comments and responses into a point-by-point response."

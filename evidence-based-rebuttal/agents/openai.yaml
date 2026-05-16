@@ -1,0 +1,4 @@
+interface:
+  display_name: "委婉反驳"
+  short_description: "撰写尊重且有证据的学术反驳"
+  default_prompt: "Use $evidence-based-rebuttal to turn this disagreement into an evidence-based clarification."

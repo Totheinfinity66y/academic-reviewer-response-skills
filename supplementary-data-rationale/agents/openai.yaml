@@ -1,0 +1,4 @@
+interface:
+  display_name: "补充数据合理性"
+  short_description: "说明新增数据如何回应审稿顾虑"
+  default_prompt: "Use $supplementary-data-rationale to justify how the new data addresses the reviewer request."

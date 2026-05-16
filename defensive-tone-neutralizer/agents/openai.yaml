@@ -1,0 +1,4 @@
+interface:
+  display_name: "防御性语调中和"
+  short_description: "去除回复中的防御或情绪化措辞"
+  default_prompt: "Use $defensive-tone-neutralizer to neutralize defensive wording in this draft response."
